@@ -60,9 +60,16 @@ A presentation exploring the transition from traditional art historical research
 
 ---
 
-## Art History Research
+## Selected Art History Research
 
-This section will contain selected academic articles, presentations, and research materials related to art history and visual culture.
+### FREE FRIDON: Metamorphoses at Rohini Gallery
+
+Art historical article about Armenian artist Fridon Aslanyan, his approach to portraiture, artistic transformation, and experimental techniques.
+
+**Published:** *Typical Moscow*, July 18, 2018
+
+**Original publication:**  
+[Read the article on Typical Moscow](https://typical-moscow.ru/free-fridon-metamorfozy-galeree-rohini/)
 
 ---
 
