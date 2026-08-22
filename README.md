@@ -56,7 +56,13 @@ Exploring how digital technologies, structured data, visualization, and AI can c
 
 A presentation exploring the transition from traditional art historical research toward digital and computational approaches to art history.
 
-*Presentation file will be added to this repository.*
+## Selected Presentations
+
+### From Art History to Digital Art History
+
+A presentation exploring the transition from traditional art historical research toward digital and computational approaches to art history.
+
+[View the presentation](./My%20way.%20From-Art-History-to-Digital-Art-History.pptx)
 
 ---
 
